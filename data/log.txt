@@ -1,0 +1,2 @@
+2025-09-22T09:14:36.656Z, amount paid: 20000, price per ounce: 2918.73, gold sold: 6.85
+2025-09-22T09:14:47.351Z, amount paid: 2000, price per ounce: 1666.15, gold sold: 1.20
